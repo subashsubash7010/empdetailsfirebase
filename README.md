@@ -345,8 +345,10 @@ public class MainActivity extends AppCompatActivity {
 
 
 
-## OUTPUT  
-<img width="1535" height="863" alt="718554086-097a4c25-9e1e-408a-9e3e-740301ea0774" src="https://github.com/user-attachments/assets/90e98c47-d7e1-4ae8-984c-83ebee33d24a" />
+## OUTPUT
+
+<img width="1535" height="832" alt="718554086-097a4c25-9e1e-408a-9e3e-740301ea0774" src="https://github.com/user-attachments/assets/7ced3ce2-6d73-4332-9a55-d615e709fc15" />
+
 <img width="1312" height="810" alt="Gemini_Generated_Image_t2ynj5t2ynj5t2yn" src="https://github.com/user-attachments/assets/7af48c3f-7244-4d03-97c4-f38c64e47ce1" />
 <img width="1306" height="816" alt="Gemini_Generated_Image_9vukll9vukll9vuk" src="https://github.com/user-attachments/assets/a9a88a30-b1cf-414c-b008-861b0a3be798" />
 
